@@ -1,0 +1,54 @@
+#workskin div {
+  display: block;
+  unicode-bidi: isolate;
+}
+
+#workskin style attribute {
+  margin: 0.0px;
+  padding: 0.0px;
+  width: 100.0%;
+  font-family: Verdana;
+  font-size: 10.0px;
+}
+
+#workskin u,
+#workskin strong {
+  color: #EF8E73;
+}
+
+#workskin .background {
+  background-color: #202124;
+  color: white;
+  padding: 5px;
+  font-size: 10.0px;
+  width: 275px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#workskin .grey {
+  background-color: #3C3E41;
+  padding: 12px;
+  width: 285px;
+}
+
+#workskin .ao3 {
+  background-color: #EF8E73;
+  color: black;
+  width: 200px;
+}
+
+#workskin .fic_summary {
+  background-color: #2E3032;
+  width: 250px;
+  padding: 5px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#workskin .ao3logo {
+  width: 20%;
+  float: right;
+  margin-top: -35px;
+  margin-right: 5px;
+}
